@@ -8,13 +8,13 @@
 | [[info|Library Info]] | display information about a library
 | [[init]] | initialize a project for use with helm/haxelib
 | [[install|Installing Libraries]] | install a library
-| [[list]] | list installed libraries
+| [[list|List Libraries]] | list installed libraries
 | [[outdated]] | show a list of outdated libraries
 | [[publish]] | publish a project for others to use it
 | [[register]] | register a username for submitting libraries
 | [[run]] | execute library specific commands
 | [[search|Library Info]] | find libraries to install
-| [[uninstall]] | uninstall a library
+| [[uninstall|Installing Libraries]] | uninstall a library
 | [[upgrade]] | upgrade a library
 | [[user]] | search for user info by username
-| [[which|Installing Libraries]] | display which library version is being used
+| [[which|List Libraries]] | display which library version is being used
