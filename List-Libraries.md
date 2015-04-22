@@ -45,3 +45,17 @@ hxtemplo@3.0.0
 markdown@1.0.0
 lime@2.3.2
 ```
+
+### Check what version is installed
+
+Need to quickly figure out what version is installed? Try the `which` command.
+
+```bash
+helm which haxepunk
+```
+
+This returns the path and version information in a simple format that could be parsed by a tool.
+
+```bash
+/usr/lib/haxe/lib/libs/haxepunk/ [2.4.3]
+```
