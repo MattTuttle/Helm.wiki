@@ -16,5 +16,5 @@
 | [[search|Library Info]] | find libraries to install
 | [[uninstall|Installing Libraries]] | uninstall a library
 | [[upgrade|List Libraries]] | upgrade a library
-| [[user]] | search for user info by username
+| user | search for user info by username
 | [[which|List Libraries]] | display which library version is being used
