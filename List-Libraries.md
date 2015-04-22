@@ -59,3 +59,13 @@ This returns the path and version information in a simple format that could be p
 ```bash
 /usr/lib/haxe/lib/libs/haxepunk/ [2.4.3]
 ```
+
+### Check for stale libraries
+
+Libraries get updated from time to time and when they do you may want to know they're available.
+
+```bash
+helm outdated
+```
+
+This checks for any outdated libraries and returns information about the newest version. It doesn't install anything so don't worry about your code breaking if you use this command.
