@@ -12,6 +12,17 @@ helm i openfl
 
 **Tip:** Assuming you have a haxelib.json file in your directory you can simply call `haxelib install` and it will install any dependencies for your project.
 
+### Install globally
+
+Certain libraries you may want to use globally. Helm by default will install everything locally but you can change that with the `-g` flag.
+
+```bash
+helm install -g markdown
+
+# you can use all of the other features of install globally as well
+helm install -g haxepunk flixel@1.0.0 flambe
+```
+
 ### Installing a specific version
 
 Sometimes you need a specific version of a library. Maybe the code you wrote is for a legacy version or you need a bleeding edge version. Whatever the case you can install that version using the following command
