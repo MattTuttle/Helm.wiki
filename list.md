@@ -11,7 +11,7 @@ helm l
 Doing this will present you with a listing of the local installed libraries.
 
 ```bash
-/Users/itmbp/Projects/haxe/Hxp/
+~/Projects/haxe/
 ├─┬ dox@1.0.0
 │ ├── hxargs@3.0.0
 │ ├── hxparse@3.0.0
@@ -37,7 +37,7 @@ helm ls --flat
 ```
 
 ```bash
-/Users/itmbp/Projects/haxe/Hxp/
+~/Projects/haxe/
 dox@1.0.0
 hxargs@3.0.0
 hxparse@3.0.0
