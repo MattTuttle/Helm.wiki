@@ -9,7 +9,7 @@
 | [[init|Library Management]] | initialize a project for use with helm/haxelib
 | [[install|Installing Libraries]] | install a library
 | [[list|List Libraries]] | list installed libraries
-| [[outdated]] | show a list of outdated libraries
+| [[outdated|List Libraries]] | show a list of outdated libraries
 | [[publish|Library Management]] | publish a project for others to use it
 | [[register|Library Management]] | register a username for submitting libraries
 | [[run]] | execute library specific commands
