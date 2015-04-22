@@ -12,7 +12,7 @@
 | [[outdated|List Libraries]] | show a list of outdated libraries
 | [[publish|Library Management]] | publish a project for others to use it
 | [[register|Library Management]] | register a username for submitting libraries
-| [[run]] | execute library specific commands
+| [[run|Running Libraries]] | execute library specific commands
 | [[search|Library Info]] | find libraries to install
 | [[uninstall|Installing Libraries]] | uninstall a library
 | [[upgrade|List Libraries]] | upgrade a library
