@@ -3,9 +3,9 @@
 | Command | Description
 | ------- | ------
 | [[bundle]] | creates a compressed package of the current project
-| [[clean]] | clears the library cache
-| [[include]] | include a library via haxe (same as `haxelib path`)
-| [[info]] | display information about a library
+| clean | clears the library cache
+| include | include a library via haxe (same as `haxelib path`)
+| [[info|Library Info]] | display information about a library
 | [[init]] | initialize a project for use with helm/haxelib
 | [[install]] | install a library
 | [[list]] | list installed libraries
@@ -13,8 +13,8 @@
 | [[publish]] | publish a project for others to use it
 | [[register]] | register a username for submitting libraries
 | [[run]] | execute library specific commands
-| [[search]] | find libraries to install
+| [[search|Library Info]] | find libraries to install
 | [[uninstall]] | uninstall a library
 | [[upgrade]] | upgrade a library
 | [[user]] | search for user info by username
-| [[which]] | display which library version is being used
+| [[which|Library Info]] | display which library version is being used
