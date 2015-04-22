@@ -7,7 +7,7 @@
 | include | include a library via haxe (same as `haxelib path`)
 | [[info|Library Info]] | display information about a library
 | [[init]] | initialize a project for use with helm/haxelib
-| [[install]] | install a library
+| [[install|Installing Libraries]] | install a library
 | [[list]] | list installed libraries
 | [[outdated]] | show a list of outdated libraries
 | [[publish]] | publish a project for others to use it
@@ -17,4 +17,4 @@
 | [[uninstall]] | uninstall a library
 | [[upgrade]] | upgrade a library
 | [[user]] | search for user info by username
-| [[which|Library Info]] | display which library version is being used
+| [[which|Installing Libraries]] | display which library version is being used
