@@ -40,3 +40,11 @@ helm submit
 This works similar to bundle in that it first creates a compressed version of your project and then sends it off to the repository server. Now everyone can enjoy your project!
 
 If you need to test what is getting sent to the server the `bundle` command is very useful in checking the contents of what will be sent.
+
+### But I don't have a username!!!
+
+Well why didn't you say so before? It's just a step away. Answer a few questions and you'll be submitting packages in no time.
+
+```bash
+helm register
+```
