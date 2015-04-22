@@ -43,7 +43,7 @@ If you need to test what is getting sent to the server the `bundle` command is v
 
 ### But I don't have a username!!!
 
-Well why didn't you say so before? It's just a step away. Answer a few questions and you'll be submitting packages in no time.
+Well, why didn't you say so before? It's just a step away. Answer a few questions and you'll be submitting packages in no time.
 
 ```bash
 helm register
