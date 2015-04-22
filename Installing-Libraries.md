@@ -47,3 +47,14 @@ helm i git@myserver.com:path/to/repo.git#branch_name
 # shortcut for github
 helm i HaxeFoundation/hxcpp
 ```
+
+### Uninstall a library
+
+When you decide you no longer need a library or just want to clear up some disk space `uninstall` is the command to use.
+
+```bash
+helm uninstall format
+
+# can also be used globally
+helm uninstall -g format
+```
