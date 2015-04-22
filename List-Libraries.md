@@ -69,3 +69,13 @@ helm outdated
 ```
 
 This checks for any outdated libraries and returns information about the newest version. It doesn't install anything so don't worry about your code breaking if you use this command.
+
+### Library XYZ is outdated! What do I do?
+
+Stay calm my friend. You can get those libraries ship shape in no time.
+
+```bash
+helm upgrade
+```
+
+Running an upgrade will check for newer versions of all the libraries and install them. For git repositories this means a fresh pull from the server.
