@@ -34,7 +34,7 @@ This will package all of your code/assets/etc into one compressed zip file that'
 When you feel like you're ready to submit the project off to the repository server you'll need to use the `submit` command.
 
 ```bash
-helm submit
+helm haxelib submit
 ```
 
 This works similar to bundle in that it first creates a compressed version of your project and then sends it off to the repository server. Now everyone can enjoy your project!
@@ -46,5 +46,11 @@ If you need to test what is getting sent to the server the `bundle` command is v
 Well, why didn't you say so before? It's just a step away. Answer a few questions and you'll be submitting packages in no time.
 
 ```bash
-helm register
+helm haxelib register
+```
+
+Need to check what projects you've submitted?
+
+```bash
+helm haxelib user username
 ```
