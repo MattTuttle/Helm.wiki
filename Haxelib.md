@@ -43,7 +43,7 @@ If you need to test what is getting sent to the server the `bundle` command is v
 
 ### But I don't have a username!!!
 
-Well, why didn't you say so before? It's just a step away. Answer a few questions and you'll be submitting packages in no time.
+If that's the case, you'll be prompted after you try to submit if you'd like to register. Fill out a short list of questions and your package will be submitted in no time. If you want to register before you submit then run this command instead.
 
 ```bash
 helm haxelib register
