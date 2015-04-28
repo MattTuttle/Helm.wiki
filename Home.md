@@ -10,8 +10,8 @@
 | [[install|Installing Libraries]] | install a library
 | [[list|List Libraries]] | list installed libraries
 | [[outdated|List Libraries]] | show a list of outdated libraries
-| [[publish|Haxelib]] | publish a project for others to use it
-| [[register|Haxelib]] | register a username for submitting libraries
+| [[haxelib publish|Haxelib]] | publish a project for others to use it
+| [[haxelib register|Haxelib]] | register a username for submitting libraries
 | [[run|Running Libraries]] | execute library specific commands
 | [[search|Library Info]] | find libraries to install
 | [[uninstall|Installing Libraries]] | uninstall a library
