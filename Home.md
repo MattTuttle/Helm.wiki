@@ -18,6 +18,6 @@ So you heard about Helm and want to know details about how each command works. W
 | [[uninstall|Installing Libraries]] | uninstall a library
 | [[upgrade|List Libraries]] | upgrade a library
 | [[which|List Libraries]] | display which library version is being used
-| haxelib user | search for user info by username
+| [[haxelib user|Haxelib]] | search for user info by username
 | [[haxelib publish|Haxelib]] | publish a project for others to use it
 | [[haxelib register|Haxelib]] | register a username for submitting libraries
