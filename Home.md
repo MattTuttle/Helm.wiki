@@ -3,6 +3,7 @@
 | Command | Description
 | ------- | ------
 | [[bundle|Haxelib]] | creates a compressed package of the current project
+| [[build|Building Projects]] | builds hxml files using Haxe |
 | clean | clears the library cache
 | include | include a library via haxe (same as `haxelib path`)
 | [[info|Library Info]] | display information about a library
