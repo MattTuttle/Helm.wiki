@@ -13,11 +13,11 @@ So you heard about Helm and want to know details about how each command works. W
 | [[install|Installing Libraries]] | install a library
 | [[list|List Libraries]] | list installed libraries
 | [[outdated|List Libraries]] | show a list of outdated libraries
-| [[haxelib publish|Haxelib]] | publish a project for others to use it
-| [[haxelib register|Haxelib]] | register a username for submitting libraries
 | [[run|Running Libraries]] | execute library specific commands
 | [[search|Library Info]] | find libraries to install
 | [[uninstall|Installing Libraries]] | uninstall a library
 | [[upgrade|List Libraries]] | upgrade a library
-| haxelib user | search for user info by username
 | [[which|List Libraries]] | display which library version is being used
+| haxelib user | search for user info by username
+| [[haxelib publish|Haxelib]] | publish a project for others to use it
+| [[haxelib register|Haxelib]] | register a username for submitting libraries
