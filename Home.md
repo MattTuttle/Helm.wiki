@@ -1,3 +1,5 @@
+So you heard about Helm and want to know details about how each command works. Well, look no further because here's the stuff you've been looking for. If you've been using Haxelib the commands should feel very familiar with some minor differences and added features.
+
 ## Commands
 
 | Command | Description
